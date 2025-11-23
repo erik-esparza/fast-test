@@ -1,0 +1,18 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencies
+venv/
+.venv/
+env/
+.env/
+
+# IDE/Editor files
+.idea/
+.vscode/
+
+# Environment variables and sensitive data
+.env
